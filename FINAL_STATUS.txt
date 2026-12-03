@@ -35,4 +35,4 @@ SECURITY / REPOSITORY
 - .env, local SQLite/WAL files, build output, logs and test artifacts are ignored.
 - No real API keys were found by the high-confidence token-pattern scan.
 - This is a verified web/PWA/provider milestone, not a claim that every planned CODX feature is complete.
-- GitHub push is being prepared only after staged-file and secret checks.
+- GitHub push completed to origin/main at commit 3aaff93; post-push working tree was clean.
