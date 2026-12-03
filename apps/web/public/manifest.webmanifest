@@ -1,0 +1,12 @@
+{
+  "id": "/", "name": "CODX AI — Code Beyond Limits", "short_name": "CODX AI",
+  "description": "A focused AI coding workspace for conversations, projects and agent workflows.",
+  "start_url": "/", "scope": "/", "display": "standalone",
+  "background_color": "#0b0f17", "theme_color": "#0b0f17",
+  "categories": ["developer", "productivity"],
+  "icons": [{ "src": "/logo-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }],
+  "shortcuts": [
+    { "name": "Workspace", "short_name": "Workspace", "url": "/workspace", "icons": [{ "src": "/logo-icon.svg", "sizes": "any", "type": "image/svg+xml" }] },
+    { "name": "Projects", "short_name": "Projects", "url": "/projects", "icons": [{ "src": "/logo-icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
+  ]
+}

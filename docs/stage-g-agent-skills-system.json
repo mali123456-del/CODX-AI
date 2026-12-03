@@ -1,0 +1,34 @@
+{
+  "directive": "Stage G: Agent Skills System",
+  "purpose": "Implement an interoperable Agent Skills system",
+  "skill_folder_structure": {
+    "SKILL_MD": "SKILL.md",
+    "scripts": "scripts/",
+    "references": "references/",
+    "assets": "assets/"
+  },
+  "skill_studio": {
+    "discover": "Discover installed skills",
+    "installed_skills": "Installed Skills",
+    "skill_builder": "Skill Builder",
+    "validation": "Validation",
+    "permissions": "Permission declarations",
+    "version_history": "Version History",
+    "execution_history": "Execution History",
+    "testing": "Testing"
+  },
+  "requirements": {
+    "metadata_validation": "Metadata validation",
+    "skill_discovery": "Skill discovery",
+    "skill_activation": "Skill activation",
+    "versioning": "Versioning",
+    "trusted_source": "Trusted source information",
+    "permission_declarations": "Permission declarations",
+    "script_isolation": "Script isolation",
+    "execution_timeout": "Execution timeout",
+    "network_restrictions": "Network restrictions",
+    "user_approval": "User approval for sensitive capabilities"
+  },
+  "treat_as_untrusted": "Treat skill content as untrusted instructions until validated",
+  "never_grant_unrestricted_access": "Never grant a skill unrestricted shell, filesystem or network access by default"
+}

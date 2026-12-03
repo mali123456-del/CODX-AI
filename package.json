@@ -1,0 +1,51 @@
+{
+  "name": "codx-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CODX AI — Code Beyond Limits: Autonomous AI coding agent and intelligent development workspace",
+  "type": "module",
+  "workspaces": [
+    "packages/shared",
+    "packages/db",
+    "packages/providers",
+    "packages/codebase",
+    "packages/knowledge",
+    "packages/agent",
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "predev": "npm run build",
+    "predev:api": "npm run build",
+    "dev:api": "npm run dev --workspace=apps/api",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:security": "vitest run tests/security",
+    "test:e2e": "playwright test --config=playwright.config.ts",
+    "pretest:e2e": "npm run build",
+    "db:migrate": "npm run db:migrate --workspace=packages/db"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.10.5",
+    "eslint": "^9.18.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.20.0",
+    "vitest": "^4.1.12"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "overrides": {
+    "@types/express": "^4.17.25",
+    "@types/express-serve-static-core": "^4.19.9"
+  }
+}

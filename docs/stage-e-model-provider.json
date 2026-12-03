@@ -1,0 +1,50 @@
+{
+  "directive": "Stage E: Model and Provider System",
+  "purpose": "Build on the existing provider abstraction and improve capability metadata",
+  "current_state": {
+    "provider_families": [
+      "OpenAI",
+      "Anthropic",
+      "Google Gemini",
+      "xAI",
+      "Meta Llama"
+    ],
+    "existing_abstraction": "Yes - provider adapter architecture already implemented",
+    "capability_metadata": "Partial - some capability metadata defined",
+    "secure_credential_storage": "Uses environment variables",
+    "provider_health_checks": "Configured and tested",
+    "timeout_and_cancellation": "Configured",
+    "retry_policy": "Configured (tested)",
+    "rate_limit_handling": "Configured",
+    "streaming": "SSE tested and working",
+    "usage_tracking": "Partial (configured, not comprehensive)",
+    "model_capability_registry": "Defined but not comprehensive",
+    "byok_configuration": "Not implemented",
+    "provider_specific_settings": "Basic configuration supported"
+  },
+  "intelligent_model_routing": {
+    "task_category": "Considered",
+    "model_capabilities": "Considered",
+    "context_requirements": "Considered",
+    "latency": "Considered",
+    "user_preferences": "Considered",
+    "available_provider_credentials": "Considered",
+    "usage_limits": "Considered",
+    "user_configured_budget": "Considered",
+    "transparent_explanation": "Provided when routing selects another model",
+    "_silently_change_model": "Never done (prohibited)",
+    "_silently_send_private_data": "Never done (prohibited)"
+  },
+  "provider_architecture_requirements": {
+    "consistent_adapter_contract": "Already implemented",
+    "secure_credential_storage": "Uses environment variables",
+    "provider_health_checks": "Configured and tested",
+    "timeout_and_cancellation": "Configured",
+    "retry_policy": "Configured (tested)",
+    "streaming_error_recovery": "Tested with SSE",
+    "usage_tracking": "Partial",
+    "model_capability_registry": "Defined",
+    "BYOK_configuration": "Not implemented",
+    "provider_specific_settings": "Basic configuration supported"
+  }
+}

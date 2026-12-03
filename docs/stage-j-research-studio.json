@@ -1,0 +1,25 @@
+{
+  "directive": "Stage J: Research Studio",
+  "purpose": "Build a source-grounded research experience",
+  "capabilities": {
+    "web_search": "Web search",
+    "source_selection": "Source selection",
+    "domain_restrictions": "Domain restrictions",
+    "multi_step_research_plans": "Multi-step research plans",
+    "document_research": "Document research",
+    "source_comparison": "Source comparison",
+    "citation_tracking": "Citation tracking",
+    "research_history": "Research history",
+    "export": "Export"
+  },
+  "evidence_ledger": {
+    "source_url": "Source URL",
+    "title": "Title",
+    "publisher": "Publisher",
+    "retrieval_date": "Retrieval date",
+    "relevant_passage": "Relevant passage",
+    "claim_supported": "Claim supported",
+    "citation_identifier": "Citation identifier"
+  },
+  "protection": "Protect against malicious web-page instructions and prompt injection"
+}

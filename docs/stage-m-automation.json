@@ -1,0 +1,22 @@
+{
+  "directive": "Stage M: Automation and Background Tasks",
+  "purpose": "Implement durable state and idempotent automation",
+  "features": {
+    "scheduled_jobs": "Scheduled jobs",
+    "webhook_triggers": "Webhook triggers",
+    "manual_triggers": "Manual triggers",
+    "conditions": "Conditions",
+    "branching": "Branching",
+    "approval_steps": "Approval steps",
+    "notifications": "Notifications",
+    "retry": "Retry",
+    "pause_resume": "Pause/resume",
+    "cancellation": "Cancellation",
+    "execution_history": "Execution history"
+  },
+  "durability": {
+    "durable_state": "Implement durable state and idempotency",
+    "clear_user_authorization": "Do not run recurring or external actions without clear user authorization",
+    "no_plain_text_credentials": "Never store credentials in plain-text workflow definitions"
+  }
+}

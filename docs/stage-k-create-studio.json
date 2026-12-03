@@ -1,0 +1,31 @@
+{
+  "directive": "Stage K: Create Studio",
+  "purpose": "Image generation, editing, and document creation",
+  "create_studio": {
+    "image_generation": "Image generation via provider adapters",
+    "image_editing": "Image editing",
+    "audio_generation": "Audio generation",
+    "speech_to_text": "Speech-to-text",
+    "text_to_speech": "Text-to-speech",
+    "video_generation": "Video generation",
+    "document_creation": "Document creation",
+    "export_and_asset_history": "Export and asset history"
+  },
+  "ui_studio": {
+    "prompt_to_ui": "Prompt-to-UI",
+    "screenshot_to_ui": "Screenshot-to-UI",
+    "design_system": "Design system",
+    "component_library": "Component library",
+    "live_preview": "Live preview",
+    "code_editor": "Code editor",
+    "file_explorer": "File explorer",
+    "responsive_preview": "Responsive preview",
+    "accessibility_checks": "Accessibility checks",
+    "browser_testing": "Browser testing",
+    "export": "Export"
+  },
+  "provider_requirements": {
+    "explicit_capability_discovery": "Use provider adapters and explicit capability discovery",
+    "approval_before_paid": "External generation may cost money. Require approval before enabling paid services."
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" role="img" aria-labelledby="title">
+  <title id="title">CODX AI — Code Beyond Limits</title>
+  <defs><linearGradient id="codx" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse"><stop stop-color="#42d6ff"/><stop offset="1" stop-color="#8b7bff"/></linearGradient></defs>
+  <g transform="translate(3 4)"><path d="M36 7H20L7 20v24l13 13h16L23 44V20h13L49 7H36Z" fill="url(#codx)"/><path d="M42 18 30 30l12 12-7 7-19-19 19-19 7 7Zm5-5 12 12v14L47 51l-7-7 9-8v-6l-9-9 7-8Z" fill="url(#codx)"/></g>
+  <text x="79" y="37" fill="#f3f7ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" font-weight="750" letter-spacing="1">CODX <tspan fill="#7fdcff" font-size="14" font-weight="650" letter-spacing="2">AI</tspan></text>
+  <text x="80" y="57" fill="#aebbd0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" letter-spacing="2.2">CODE BEYOND LIMITS</text>
+</svg>

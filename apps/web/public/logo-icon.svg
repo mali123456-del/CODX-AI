@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">CODX AI original code-path mark</title>
+  <defs>
+    <linearGradient id="codx" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse"><stop stop-color="#42d6ff"/><stop offset="1" stop-color="#8b7bff"/></linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop stop-color="#152c42"/><stop offset="1" stop-color="#17172e"/></linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#tile)" stroke="#33445e" stroke-width="1.5"/>
+  <path d="M30 15H22L13 24v16l9 9h8M34 15l17 17-17 17M50 15 34 31 50 47" fill="none" stroke="url(#codx)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="50" cy="15" r="2.5" fill="#42d6ff"/><circle cx="50" cy="47" r="2.5" fill="#8b7bff"/>
+</svg>

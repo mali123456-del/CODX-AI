@@ -1,0 +1,38 @@
+CODX AI — CURRENT PHASE STATUS (2026-12-03)
+============================================
+
+VERIFICATION
+- npm run build: PASS (all 8 workspaces)
+- TypeScript workspace compilation: PASS
+- npm test: PASS (95/95 tests across 8 files)
+- Playwright: PASS (1 end-to-end browser journey)
+- npm run lint: PASS (0 errors, 13 explicit-any warnings remain)
+- npm audit --omit=dev: PASS (0 vulnerabilities)
+- Vite production bundle: 361.98 kB JS / 110.73 kB gzip; 17.94 kB CSS / 4.39 kB gzip
+
+IMPLEMENTED IN THIS PHASE
+1. Eight named OpenAI-compatible provider presets: Groq, OpenRouter, DeepSeek, Mistral AI, xAI, Together AI, Fireworks AI and Cerebras.
+2. Mocked model-discovery contract tests for all eight presets. These do not verify live credentials, billing, model access or provider-specific tool/vision/reasoning parity.
+3. Installable PWA manifest, service-worker asset, offline shell page and install shortcuts.
+4. Service worker excludes API routes from caching; authenticated data and provider keys are not cached.
+5. Project dialog keyboard focus, Escape handling, focus containment and focus restoration.
+6. Agent-mode arrow-key navigation, skip link, main landmarks and screen-reader streaming status.
+7. Improved semantic colors and responsive layout breakpoint.
+8. Updated competitor/provider research, feature inventory, README, changelog and implementation-status documentation.
+
+CURRENT LIMITATIONS
+- Native Windows/Tauri desktop: BLOCKED; Rust, Cargo and MSVC toolchain are unavailable. PWA is not a native desktop package.
+- PWA: manifest, icon and service-worker assets are browser-tested; production-mode worker activation/offline Cache Storage test remains.
+- Live provider credentials and provider-specific feature parity: NOT VERIFIED.
+- Ollama inference: NOT IMPLEMENTED.
+- GGUF inference: NOT IMPLEMENTED; binary inspection is not inference.
+- Tree-sitter can load grammars by WASM path, but this checkout does not ship a universal language pack.
+- PPTX extraction: PARTIAL.
+- Complete WCAG audit, RAG evaluation/vector retrieval/reranking, MCP marketplace and multimedia workflows: INCOMPLETE.
+
+SECURITY / REPOSITORY
+- Custom gateway DNS pinning and local-network restrictions remain in place.
+- .env, local SQLite/WAL files, build output, logs and test artifacts are ignored.
+- No real API keys were found by the high-confidence token-pattern scan.
+- This is a verified web/PWA/provider milestone, not a claim that every planned CODX feature is complete.
+- GitHub push is being prepared only after staged-file and secret checks.

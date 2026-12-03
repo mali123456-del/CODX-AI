@@ -1,0 +1,107 @@
+export function buildOpenApiSpec() {
+  return {
+    openapi: '3.1.0',
+    info: {
+      title: 'CODX AI Public API',
+      version: '1.0.0',
+      description: 'Versioned REST & SSE API for CODX AI autonomous coding agent workspace.',
+    },
+    servers: [{ url: '/api/v1' }],
+    components: {
+      securitySchemes: {
+        bearerAuth: { type: 'http', scheme: 'bearer' },
+        sessionCookie: { type: 'apiKey', in: 'cookie', name: 'codx_session' },
+      },
+    },
+    security: [{ bearerAuth: [] }, { sessionCookie: [] }],
+    paths: {
+      '/health': { get: { summary: 'Server and database health check', security: [] } },
+      '/openapi.json': { get: { summary: 'OpenAPI 3.1 specification', security: [] } },
+      '/auth/register': { post: { summary: 'Register user and create isolated workspace tenant', security: [] } },
+      '/auth/login': { post: { summary: 'Authenticate and issue session token/cookie', security: [] } },
+      '/auth/logout': { post: { summary: 'Revoke active session' } },
+      '/auth/me': { get: { summary: 'Current user, tenant, and memberships' } },
+      '/tokens': {
+        get: { summary: 'List tenant API tokens' },
+        post: { summary: 'Create scoped API token' },
+      },
+      '/tokens/{id}': { delete: { summary: 'Revoke API token' } },
+      '/providers': {
+        get: { summary: 'List masked provider configurations' },
+        post: { summary: 'Configure encrypted BYOK provider credential' },
+      },
+      '/providers/{provider}/discover': { post: { summary: 'Run live model discovery for provider' } },
+      '/providers/{provider}': { delete: { summary: 'Delete provider credential and cached models' } },
+      '/models': { get: { summary: 'List model capability registry' } },
+      '/models/{provider}/{modelId}': { patch: { summary: 'Enable or disable a model' } },
+      '/usage': { get: { summary: 'Usage history and daily/monthly summary' } },
+      '/usage/budgets': { patch: { summary: 'Configure workspace daily/monthly USD budgets' } },
+      '/projects': {
+        get: { summary: 'List tenant projects' },
+        post: { summary: 'Create/connect a project' },
+      },
+      '/projects/{id}': {
+        get: { summary: 'Get project details' },
+        patch: { summary: 'Update project settings or rename/archive' },
+        delete: { summary: 'Delete project' },
+      },
+      '/projects/{id}/scan': { post: { summary: 'Scan project repository and build symbol index' } },
+      '/projects/{id}/search': { get: { summary: 'Search project code and symbols' } },
+      '/projects/{id}/graph': { get: { summary: 'Build project dependency graph' } },
+      '/projects/{id}/files': { get: { summary: 'List non-sensitive project files' } },
+      '/projects/{id}/file': { get: { summary: 'Read path-jailed file content' } },
+      '/projects/{id}/checkpoints': { get: { summary: 'List project checkpoints' } },
+      '/projects/{id}/checkpoints/{checkpointId}/restore': { post: { summary: 'Safely restore checkpoint' } },
+      '/conversations': {
+        get: { summary: 'List conversations' },
+        post: { summary: 'Create conversation' },
+      },
+      '/conversations/{id}': {
+        get: { summary: 'Get conversation with messages and attachments' },
+        patch: { summary: 'Update conversation mode/model/project/title' },
+      },
+      '/conversations/{id}/attachments': { post: { summary: 'Upload text/code attachment to conversation' } },
+      '/conversations/{id}/messages': { post: { summary: 'Send message (supports SSE streaming with ?stream=true)' } },
+      '/conversations/{id}/export': { get: { summary: 'Export conversation history' } },
+      '/tasks': {
+        get: { summary: 'List agent tasks' },
+        post: { summary: 'Create agent task' },
+      },
+      '/tasks/{id}': { get: { summary: 'Get agent task, steps, tool calls, approvals, and diffs' } },
+      '/tasks/{id}/start': { post: { summary: 'Start agent task orchestration' } },
+      '/tasks/{id}/approve': { post: { summary: 'Approve or reject pending approval request' } },
+      '/tasks/{id}/pause': { post: { summary: 'Pause running task' } },
+      '/tasks/{id}/resume': { post: { summary: 'Resume paused task' } },
+      '/tasks/{id}/cancel': { post: { summary: 'Cancel task' } },
+      '/tasks/{id}/retry': { post: { summary: 'Retry failed task' } },
+      '/tasks/{id}/export': { get: { summary: 'Export full task report (JSON + Markdown)' } },
+      '/knowledge/documents': {
+        get: { summary: 'List knowledge documents' },
+        post: { summary: 'Ingest and chunk knowledge document' },
+      },
+      '/knowledge/documents/{id}': { delete: { summary: 'Delete knowledge document' } },
+      '/knowledge/search': { post: { summary: 'Search knowledge chunks with verified citations' } },
+      '/knowledge/datasets': {
+        get: { summary: 'List datasets' },
+        post: { summary: 'Import, validate, deduplicate, and scan dataset' },
+      },
+      '/knowledge/datasets/{id}': { delete: { summary: 'Delete dataset' } },
+      '/knowledge/crawl': {
+        get: { summary: 'List web crawl jobs' },
+        post: { summary: 'Execute SSRF-hardened web crawl job' },
+      },
+      '/gguf': { get: { summary: 'List inspected GGUF models' } },
+      '/gguf/inspect': { post: { summary: 'Inspect GGUF binary header, SHA-256, hardware, and runtime' } },
+      '/skills': {
+        get: { summary: 'List skills' },
+        post: { summary: 'Create or update skill' },
+      },
+      '/skills/{id}': { patch: { summary: 'Enable or disable skill' } },
+      '/instructions': {
+        get: { summary: 'List global/project/agent instructions' },
+        post: { summary: 'Create instruction rule' },
+      },
+      '/audit-logs': { get: { summary: 'List tenant audit logs' } },
+    },
+  };
+}

@@ -1,0 +1,23 @@
+{
+  "directive": "Stage H: MCP and Integrations",
+  "purpose": "Implement MCP server registry and tool integration",
+  "capabilities": {
+    "mcp_server_registry": "MCP server registry",
+    "server_connection": "Server connection",
+    "tool_discovery": "Tool discovery",
+    "resource_discovery": "Resource discovery",
+    "prompt_discovery": "Prompt discovery",
+    "authentication": "Authentication",
+    "permission_controls": "Permission controls",
+    "connection_health": "Connection health",
+    "execution_logs": "Execution logs",
+    "disconnect_revoke": "Disconnect/revoke"
+  },
+  "separation": {
+    "read_only_tools": "Separate read-only tools from write-capable tools",
+    "explicit_approval": "Require explicit approval for sensitive or destructive actions",
+    "validate_schemas": "Validate tool input and output schemas",
+    "untrusted_responses": "Treat external tool responses as untrusted data",
+    "override_instructions": "Never allow MCP output to override system or developer instructions"
+  }
+}

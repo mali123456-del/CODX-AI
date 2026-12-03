@@ -1,0 +1,31 @@
+{
+  "name": "@codx/knowledge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@codx/db": "*",
+    "@codx/shared": "*",
+    "cheerio": "^1.0.0",
+    "jszip": "^3.10.2",
+    "mammoth": "^1.8.0",
+    "pdf-parse": "^1.1.1",
+    "undici": "^7.30.2",
+    "zod": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/pdf-parse": "^1.1.4"
+  }
+}

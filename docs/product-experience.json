@@ -1,0 +1,81 @@
+{
+  "directive": "Stage D: Target CODX Product Experience",
+  "purpose": "Define the proposed information architecture and evaluate it against existing routes",
+  "workspace": {
+    "name": "WORKSPACE",
+    "panels": [
+      "Command Center",
+      "Chat",
+      "Projects",
+      "Sessions"
+    ]
+  },
+  "intelligence": {
+    "name": "INTELLIGENCE",
+    "panels": [
+      "Agents",
+      "Skills",
+      "Memory",
+      "Knowledge Hub",
+      "Research"
+    ]
+  },
+  "development": {
+    "name": "DEVELOPMENT",
+    "panels": [
+      "Code Workspace",
+      "Terminal",
+      "File Explorer",
+      "Diff Review",
+      "Testing",
+      "Browser Preview"
+    ]
+  },
+  "creation": {
+    "name": "CREATION",
+    "panels": [
+      "Create Studio",
+      "UI Studio",
+      "Documents",
+      "Data Studio"
+    ]
+  },
+  "execution": {
+    "name": "EXECUTION",
+    "panels": [
+      "Automations",
+      "Integrations",
+      "MCP",
+      "Tools",
+      "Background Tasks"
+    ]
+  },
+  "management": {
+    "name": "MANAGEMENT",
+    "panels": [
+      "Models",
+      "Providers",
+      "Datasets",
+      "Evaluations",
+      "Analytics",
+      "Activity Center"
+    ]
+  },
+  "administration": {
+    "name": "ADMINISTRATION",
+    "panels": [
+      "Security",
+      "Permissions",
+      "Team",
+      "API",
+      "Settings",
+      "Help"
+    ]
+  },
+  "key_principles": [
+    "Maintain one unified workspace",
+    "Do not create disconnected dashboards or confusing navigation",
+    "Every panel must connect to real functionality",
+    "Never create fake buttons, fake metrics, mock integrations presented as working, or placeholder execution controls"
+  ]
+}

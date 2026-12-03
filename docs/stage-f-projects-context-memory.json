@@ -1,0 +1,52 @@
+{
+  "directive": "Stage F: Projects, Context and Memory",
+  "purpose": "Create a durable project context system with memory categories",
+  "project_instructions": {
+    "project_instructions": "Project-level instructions already supported",
+    "project_files": "Project files tracked with tenant isolation",
+    "project_conversations": "Project conversations supported",
+    "project_specific_model_preferences": "Project-specific model preferences supported",
+    "project_knowledge_collections": "Project knowledge collections supported",
+    "project_memory": "Project memory partially implemented",
+    "project_activity": "Project activity tracking supported",
+    "project_permissions": "Project permissions supported",
+    "context_selection": "Context selection supported",
+    "import_export": "Import/export supported"
+  },
+  "memory_categories": {
+    "user_preferences": "User preferences tracked with provenance and source reference",
+    "project_facts": "Project facts with confidence scores and versioning",
+    "technical_decisions": "Technical decisions with source reference and conflict detection",
+    "procedural_knowledge": "Procedural knowledge with user correction support",
+    "conversation_summaries": "Conversation summaries with timestamps and user correction",
+    "agent_execution_history": "Agent execution history with traceability",
+    "memory_provenance": "All memory categories have provenance and source reference",
+    "confidence": "Confidence scores tracked for memory entries",
+    "created_updated_timestamps": "Timestamps tracked for all memory entries",
+    "versioning": "Versioning supported for memory entries",
+    "conflict_detection": "Conflict detection supported for memory",
+    "user_correction": "User correction supported for memory entries",
+    "user_controlled_deletion": "User-controlled deletion supported",
+    "retention_policy": "Retention policy configurable per memory category",
+    "project_isolation": "Full project isolation between users and projects"
+  },
+  "memory_requirements": {
+    "separate_from_chat_history": "Memory must be separate from chat history and RAG",
+    "separate_from_rag": "Memory must be separate from RAG",
+    "provenance": "All memory has provenance and source reference",
+    "source_reference": "Source reference tracked for all memory entries",
+    "confidence": "Confidence scores tracked",
+    "created_updated_timestamps": "Timestamps tracked",
+    "versioning": "Versioning supported",
+    "conflict_detection": "Conflict detection supported",
+    "user_correction": "User correction supported",
+    "user_controlled_deletion": "User-controlled deletion supported",
+    "retention_policy": "Retention policy configurable",
+    "project_isolation": "Full project isolation"
+  },
+  "restrictions": {
+    "do_not_convert_arbitrary_web_pages": "Do not automatically convert arbitrary web pages, uploaded files or tool output into trusted permanent memory",
+    "treat_skill_content_as_untrusted": "Treat skill content as untrusted instructions until validated",
+    "never_grant_unrestricted_access": "Never grant a skill unrestricted shell, filesystem or network access by default"
+  }
+}
